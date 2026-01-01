@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Étudiante Embedded & Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container nav">
+            <h1 class="logo">Portfolio</h1>
+            <ul class="nav-links">
+                <li><a href="#about">À propos</a></li>
+                <section class="section">
+                    <div class="container">
+                        <h2>Profil Ingénieur</h2>
+                        <ul>
+                            <li>Conception et développement de systèmes embarqués</li>
+                            <li>Architecture IoT et communication temps réel</li>
+                            <li>Développement d’applications web et interfaces industrielles</li>
+                            <li>Travail en environnement académique et industriel</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Étudiante Ingénieure en Systèmes Embarqués & Web</h2>
+            <p>
+                Spécialisée en IoT, systèmes embarqués et développement web full stack.
+                Expérience académique et industrielle (automobile, industrie, IoT).
+            </p>
+            <a href="cv.pdf" class="btn">Télécharger mon CV</a>
+
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2>À propos de moi</h2>
+            <p>
+                Je suis étudiante en terminale spécialisée en systèmes embarqués.
+                J’apprends le développement web afin de créer des interfaces modernes
+                et des applications connectées aux systèmes embarqués.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills" class="section bg-light">
+        <div class="container">
+            <h2>Compétences</h2>
+            <div class="skills-grid">
+                <div class="skill">HTML5</div>
+                <div class="skill">CSS3</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">C / C++</div>
+                <div class="skill">Systèmes embarqués</div>
+                <div class="skill">Git / GitHub</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2>Projets Académiques & Professionnels</h2>
+
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <span class="date">Sep. 2025 – Déc. 2025</span>
+                    <h3>Projet Diagnostic Automobile – ENISO</h3>
+                    <p>
+                        Développement d’un tableau de bord de diagnostic UDS pour
+                        calculateur de transmission automobile.
+                        Utilisation d’outils professionnels pour l’analyse CAN.
+                    </p>
+                    <div class="tags">
+                        <span>CANoe</span>
+                        <span>CANdela Studio</span>
+                        <span>UDS</span>
+                        <span>CAN</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="date">Oct. 2025 – Déc. 2025</span>
+                    <h3>Application Web de Gestion des Étudiants – ENISO</h3>
+                    <p>
+                        Conception et développement d’une application web complète
+                        pour la gestion des étudiants avec architecture MERN.
+                    </p>
+                    <div class="tags">
+                        <span>React.js</span>
+                        <span>Express.js</span>
+                        <span>MongoDB</span>
+                        <span>Node.js</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="date">Août 2025 – Sep. 2025</span>
+                    <h3>Stage Ingénieur IoT – YUCCAINFO</h3>
+                    <p>
+                        Conception et implémentation d’une architecture IoT connectée
+                        utilisant le protocole MQTT pour la communication sécurisée
+                        entre une application Android et un ESP32.
+                    </p>
+                    <div class="tags">
+                        <span>Kotlin</span>
+                        <span>MQTT</span>
+                        <span>ESP32</span>
+                        <span>IoT</span>
+                        <span>Android Studio</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="date">Août 2025</span>
+                    <h3>Stage Ingénieur – LEONI</h3>
+                    <p>
+                        Développement d’une interface locale pour la supervision
+                        industrielle de la table TS1500 avec détection de pannes
+                        et notification de maintenance.
+                    </p>
+                    <div class="tags">
+                        <span>Flask</span>
+                        <span>Python</span>
+                        <span>SQLite</span>
+                        <span>Modbus TCP</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="date">Fév. 2025 – Mai 2025</span>
+                    <h3>PFA – Système Intelligent de Détection d’Accident</h3>
+                    <p>
+                        Développement d’un système embarqué intelligent basé sur
+                        STM32 et ESP avec communication temps réel via WebSocket.
+                    </p>
+                    <div class="tags">
+                        <span>STM32</span>
+                        <span>C++</span>
+                        <span>ESP8266</span>
+                        <span>WebSocket</span>
+                        <span>UART / I2C</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <h2>Contact</h2>
+            <form id="contact-form">
+                <input type="text" placeholder="Votre nom" required>
+                <input type="email" placeholder="Votre email" required>
+                <textarea placeholder="Votre message" required></textarea>
+                <button type="submit">Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 - Portfolio Étudiante Embedded & Web</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
